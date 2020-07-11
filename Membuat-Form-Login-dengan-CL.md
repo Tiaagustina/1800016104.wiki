@@ -15,6 +15,7 @@ Didalam xampp htdocs
 
 5. Membuat codingan m_user php pada folder model
 
+![20200711_102609](https://user-images.githubusercontent.com/62325222/87215816-6b25b280-c364-11ea-8ba1-4d6c99cf8dfb.jpg)
 6. Membuat codingan user_form php
 
 
